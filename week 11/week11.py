@@ -5,14 +5,15 @@ def y(x): return e ** (2/3 * (x**3))
 
 n, xplot, yplot = 0, [], []
 def euler(f, x, y, h):
-    global n, xplot, yplot
+    global n, xplot, yplot, steps
     y1, x1 = y + h * f(x, y), x+h
     n += 1
     xplot.append(x1)
     yplot.append(y1)
-    if n < 20: euler(f, x1, y1, h)
+    if n < steps: euler(f, x1, y1, h)
 
-euler(f, 0, 1, 1/20)
+steps = 20
+euler(f, 0, 1, 1/steps)
 exact_yplot = list(map(y, xplot))
 plt.scatter(xplot, yplot)
 plt.scatter(xplot, exact_yplot)
