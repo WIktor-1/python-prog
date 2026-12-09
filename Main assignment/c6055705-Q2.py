@@ -1,6 +1,5 @@
 from sympy import *
-from sympy.abc import *
-import math as x
+from sympy.abc import x
 
 g = sin(x**2 + 3)
 h = E**x - 5*x**3 + 6*x**2 - 4
