@@ -8,7 +8,7 @@ Assignment details:
   These are the answers to the Programming coursework task.
 
 Submission files:
-  Files included: "README.md", "c6055705-Q1.py", "c6055705-Q2.py", "c6055705-Q3.py"
+  Files included: "README.md", "c6055705-Q1.py", "c6055705-Q2.py", "c6055705-Q3.py", "input.csv"
 
 AI Transparency Scale declaration:
   AITS: 1
