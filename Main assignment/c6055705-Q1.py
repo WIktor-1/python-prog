@@ -6,7 +6,7 @@ try: Matrix_input = np.genfromtxt("input.csv", delimiter=",", dtype=int)
 except FileNotFoundError: print(f"Could not find file")
 
 a = Matrix_input[:,0]
-f = a[0]*cos(a[1]*x + a[2]) + a[3]*e**(-a[4]*x)
+f = a[0]*cos(a[1]*x + a[2]) + a[3]*E**(-a[4]*x)
 
 pprint(f"f(7) = {f.subs(x, 7)}")
 pprint(f"second derivative of f(x) = {diff(f, x, 2)}")
